@@ -1,0 +1,62 @@
+<nav class="navbar">
+    <h2 class="logo">MyShop</h2>
+    <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Product Items</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+        <li><a href="about.html">About Us</a></li>
+    </ul>
+</nav>
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Register</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h2>Create Account</h2>
+    <form onsubmit="return validateRegister()">
+        <input type="text" id="name" placeholder="Full Name">
+        <input type="email" id="email" placeholder="Email">
+        <input type="password" id="pass" placeholder="Password">
+        <input type="password" id="cpass" placeholder="Confirm Password">
+        <button type="submit">Register</button>
+    </form>
+
+    <script src="script.js"></script>
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h2>Login</h2>
+    <form onsubmit="return validateLogin()">
+        <input type="email" id="loginEmail" placeholder="Email">
+        <input type="password" id="loginPass" placeholder="Password">
+        <button type="submit">Login</button>
+    </form>
+
+    <script src="script.js"></script>
+</body>
+</html>
+<h2>Your Orders</h2>
+<ul>
+    <li>Order #101 – Phone</li>
+    <li>Order #102 – Laptop</li>
+</ul>
+<h2>Your Wishlist</h2>
+<ul>
+    <li>Smart Watch</li>
+    <li>Bluetooth Speaker</li>
+</ul>
+<h2>Comments & Reviews</h2>
+<p>“Great product!” – User1</p>
+<p>“Fast delivery!” – User2</p>
+<h2>Customer Care & Reporting</h2>
+<p>Email: support@myshop.com</p>
+<p>Call: 1800-123-456</p>
+<p>Report an Issue: <a href="#">Click here</a></p>
